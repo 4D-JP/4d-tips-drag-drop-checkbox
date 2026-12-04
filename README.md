@@ -1,5 +1,7 @@
 # example-drag-drop-checkbox
 
+**日本語** | [English](README.en.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md)
+
 4D のフォームで、**入力オブジェクトからのドラッグ＆ドロップを、チェックボックスの代わりにボタンで受け付ける**方法を示すサンプルプロジェクトです。チェックボックスはドロップ先にできません。
 
 ![スクリーンショット](ss.png)
