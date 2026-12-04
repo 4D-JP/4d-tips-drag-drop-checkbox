@@ -73,7 +73,7 @@ En 4D solo ciertos objetos pueden ser destinos de soltado, y **las casillas de v
 | Botón imagen | – | ○ |
 | Casilla de verificación | – | – |
 
-- Referencias: [Arrastrable](https://developer.4d.com/docs/es/FormObjects/propertiesAction#draggable) / [Soltable](https://developer.4d.com/docs/es/FormObjects/propertiesAction#droppable)
+- Referencias: [Arrastrable](https://developer.4d.com/docs/es/FormObjects/propertiesAction#arrastrable) / [Soltable](https://developer.4d.com/docs/es/FormObjects/propertiesAction#soltable)
 - `cb` (casilla de verificación) tiene eventos de soltado activados en el formulario, pero no acepta soltados. Está ahí a modo de comparación.
 - `btn` (botón) acepta soltados y cambia su icono a `active.png` (aspecto marcado) en `On Drop`. Un clic también alterna entre `normal.png` y `active.png`, por lo que funciona como una casilla de verificación.
 

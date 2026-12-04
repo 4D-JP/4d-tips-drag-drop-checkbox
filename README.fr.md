@@ -73,7 +73,7 @@ Dans 4D, seuls certains objets peuvent être des cibles de dépôt, et **les cas
 | Bouton image | – | ○ |
 | Case à cocher | – | – |
 
-- Références : [Déplaçable](https://developer.4d.com/docs/fr/FormObjects/propertiesAction#draggable) / [Déposable](https://developer.4d.com/docs/fr/FormObjects/propertiesAction#droppable)
+- Références : [Déplaçable](https://developer.4d.com/docs/fr/FormObjects/propertiesAction#glissable) / [Déposable](https://developer.4d.com/docs/fr/FormObjects/propertiesAction#déposable)
 - `cb` (case à cocher) a des événements de dépôt activés dans le formulaire, mais n'accepte pas les dépôts. Elle sert de comparaison.
 - `btn` (bouton) accepte les dépôts et passe son icône à `active.png` (aspect coché) dans `On Drop`. Un clic alterne aussi entre `normal.png` et `active.png`, ce qui le fait fonctionner comme une case à cocher.
 
